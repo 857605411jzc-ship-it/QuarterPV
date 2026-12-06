@@ -1,0 +1,13 @@
+Mode,Selection,Review capacity,Pairs with new reports,Pairs with action within four quarters
+Quarterly reports,Study-end eligibility,20,20,0
+Quarterly reports,Study-end eligibility,50,46,0
+Quarterly reports,Study-end eligibility,100,95,0
+Quarterly reports,Contemporaneous eligibility,20,31,0
+Quarterly reports,Contemporaneous eligibility,50,118,0
+Quarterly reports,Contemporaneous eligibility,100,265,0
+Distinct case,Study-end eligibility,20,20,0
+Distinct case,Study-end eligibility,50,46,0
+Distinct case,Study-end eligibility,100,94,0
+Distinct case,Contemporaneous eligibility,20,29,0
+Distinct case,Contemporaneous eligibility,50,117,0
+Distinct case,Contemporaneous eligibility,100,264,0

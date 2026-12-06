@@ -1,0 +1,52 @@
+{
+  "Registry": {
+    "selected": 32,
+    "Matched title and description": {
+      "All positive cells": 1466,
+      "Positive cells in linked arms": 1109,
+      "unchanged": 1108,
+      "Studies with positive cells in linked arms": 23,
+      "Studies with unchanged matched cells": 22
+    }
+  },
+  "Published flags": {
+    "Chemical method earlier": 4205,
+    "Both methods in the same quarter": 2835,
+    "MGPS earlier": 115
+  },
+  "Paired flags": {
+    "Counts by difference in quarters": {
+      "-1": 1,
+      "0": 413,
+      "1": 192,
+      "2": 13
+    },
+    "Unique pairs with a documented action": 4
+  },
+  "Current entry flags": {
+    "Pairs flagged by both methods": 619,
+    "Study-end only": 555,
+    "Current entry only": 9
+  },
+  "Target network": {
+    "Items mapped in Reactome v75": {
+      "Direct-target coverage": 42,
+      "Positive same-event neighbor": 18
+    },
+    "Earlier training assessments": 289,
+    "Largest earlier peer value": 1.163443129358076,
+    "Training assessments with peer evidence": 13,
+    "eligible": 440,
+    "earlier": 293,
+    "tested": 147,
+    "primary": 54,
+    "audit": {
+      "Original referrals": 35,
+      "Expanded referrals": 37,
+      "Referral outcomes": {
+        "Confirmed revision": 16
+      }
+    },
+    "Durvalumab peer value": 2.4141568686511503
+  }
+}

@@ -1,0 +1,5 @@
+Period,Group,Pair quarters with reports,New cases,Known case with new pair,Prior case and pair only
+historical,All eligible pairs,73161,65098,3121,4942
+historical,Previously observed pairs,27374,21587,845,4942
+development,All eligible pairs,200284,176929,10556,12799
+development,Previously observed pairs,70668,54768,3101,12799
