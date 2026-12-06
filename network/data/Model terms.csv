@@ -1,0 +1,597 @@
+Quarter end,Model,Fitted model,Predictor,Missing indicator
+2021-03-31,M2,M2,Days since first public record,0
+2021-03-31,M2,M2,Explicit request,0
+2021-03-31,M2,M2,Number of public reports,0
+2021-03-31,M2,M2,Other regulatory action,0
+2021-03-31,M2,M2,Periodic safety referral,0
+2021-03-31,M2,M2,Lower bound on years since US approval,0
+2021-03-31,M2,M2,Lower bound on years since US approval,1
+2021-03-31,M2,M2,Years since approval,0
+2021-03-31,M2,M2,Years since approval,1
+2021-03-31,M2,M2,Log drug reports,0
+2021-03-31,M2,M2,Log drug reports,1
+2021-03-31,M2,M2,Log recent reports,0
+2021-03-31,M2,M2,Log recent reports,1
+2021-03-31,M2,M2,Reporting trend,0
+2021-03-31,M2,M2,Reporting trend,1
+2021-03-31,M2,M2,Log count of drug class neighbours,0
+2021-03-31,M2,M2,Log count of drug class neighbours,1
+2021-03-31,M2,M2,Log reports for drug class neighbours,0
+2021-03-31,M2,M2,Log reports for drug class neighbours,1
+2021-03-31,M2,M2,Highest chemical similarity,0
+2021-03-31,M2,M2,Highest chemical similarity,1
+2021-03-31,M2,M2,Log reports for chemical neighbours,0
+2021-03-31,M2,M2,Log reports for chemical neighbours,1
+2021-03-31,M3,M3,Days since first public record,0
+2021-03-31,M3,M3,Explicit request,0
+2021-03-31,M3,M3,Number of public reports,0
+2021-03-31,M3,M3,Other regulatory action,0
+2021-03-31,M3,M3,Periodic safety referral,0
+2021-03-31,M3,M3,Lower bound on years since US approval,0
+2021-03-31,M3,M3,Lower bound on years since US approval,1
+2021-03-31,M3,M3,Years since approval,0
+2021-03-31,M3,M3,Years since approval,1
+2021-03-31,M3,M3,Log drug reports,0
+2021-03-31,M3,M3,Log drug reports,1
+2021-03-31,M3,M3,Log recent reports,0
+2021-03-31,M3,M3,Log recent reports,1
+2021-03-31,M3,M3,Reporting trend,0
+2021-03-31,M3,M3,Reporting trend,1
+2021-03-31,M3,M3,Log count of drug class neighbours,0
+2021-03-31,M3,M3,Log count of drug class neighbours,1
+2021-03-31,M3,M3,Log reports for drug class neighbours,0
+2021-03-31,M3,M3,Log reports for drug class neighbours,1
+2021-03-31,M3,M3,Highest chemical similarity,0
+2021-03-31,M3,M3,Highest chemical similarity,1
+2021-03-31,M3,M3,Log reports for chemical neighbours,0
+2021-03-31,M3,M3,Log reports for chemical neighbours,1
+2021-03-31,M3,M3,Log number of human targets,0
+2021-03-31,M3,M3,Log number of human targets,1
+2021-03-31,M3,M3,Log reports for target neighbours,0
+2021-03-31,M3,M3,Log reports for target neighbours,1
+2021-06-30,M2,M2,Days since first public record,0
+2021-06-30,M2,M2,Explicit request,0
+2021-06-30,M2,M2,Number of public reports,0
+2021-06-30,M2,M2,Other regulatory action,0
+2021-06-30,M2,M2,Periodic safety referral,0
+2021-06-30,M2,M2,Lower bound on years since US approval,0
+2021-06-30,M2,M2,Lower bound on years since US approval,1
+2021-06-30,M2,M2,Years since approval,0
+2021-06-30,M2,M2,Years since approval,1
+2021-06-30,M2,M2,Log drug reports,0
+2021-06-30,M2,M2,Log drug reports,1
+2021-06-30,M2,M2,Log recent reports,0
+2021-06-30,M2,M2,Log recent reports,1
+2021-06-30,M2,M2,Reporting trend,0
+2021-06-30,M2,M2,Reporting trend,1
+2021-06-30,M2,M2,Log count of drug class neighbours,0
+2021-06-30,M2,M2,Log count of drug class neighbours,1
+2021-06-30,M2,M2,Log reports for drug class neighbours,0
+2021-06-30,M2,M2,Log reports for drug class neighbours,1
+2021-06-30,M2,M2,Highest chemical similarity,0
+2021-06-30,M2,M2,Highest chemical similarity,1
+2021-06-30,M2,M2,Log reports for chemical neighbours,0
+2021-06-30,M2,M2,Log reports for chemical neighbours,1
+2021-06-30,M3,M3,Days since first public record,0
+2021-06-30,M3,M3,Explicit request,0
+2021-06-30,M3,M3,Number of public reports,0
+2021-06-30,M3,M3,Other regulatory action,0
+2021-06-30,M3,M3,Periodic safety referral,0
+2021-06-30,M3,M3,Lower bound on years since US approval,0
+2021-06-30,M3,M3,Lower bound on years since US approval,1
+2021-06-30,M3,M3,Years since approval,0
+2021-06-30,M3,M3,Years since approval,1
+2021-06-30,M3,M3,Log drug reports,0
+2021-06-30,M3,M3,Log drug reports,1
+2021-06-30,M3,M3,Log recent reports,0
+2021-06-30,M3,M3,Log recent reports,1
+2021-06-30,M3,M3,Reporting trend,0
+2021-06-30,M3,M3,Reporting trend,1
+2021-06-30,M3,M3,Log count of drug class neighbours,0
+2021-06-30,M3,M3,Log count of drug class neighbours,1
+2021-06-30,M3,M3,Log reports for drug class neighbours,0
+2021-06-30,M3,M3,Log reports for drug class neighbours,1
+2021-06-30,M3,M3,Highest chemical similarity,0
+2021-06-30,M3,M3,Highest chemical similarity,1
+2021-06-30,M3,M3,Log reports for chemical neighbours,0
+2021-06-30,M3,M3,Log reports for chemical neighbours,1
+2021-06-30,M3,M3,Log number of human targets,0
+2021-06-30,M3,M3,Log number of human targets,1
+2021-06-30,M3,M3,Log reports for target neighbours,0
+2021-06-30,M3,M3,Log reports for target neighbours,1
+2021-09-30,M2,M2,Days since first public record,0
+2021-09-30,M2,M2,Explicit request,0
+2021-09-30,M2,M2,Number of public reports,0
+2021-09-30,M2,M2,Other regulatory action,0
+2021-09-30,M2,M2,Periodic safety referral,0
+2021-09-30,M2,M2,Lower bound on years since US approval,0
+2021-09-30,M2,M2,Lower bound on years since US approval,1
+2021-09-30,M2,M2,Years since approval,0
+2021-09-30,M2,M2,Years since approval,1
+2021-09-30,M2,M2,Log drug reports,0
+2021-09-30,M2,M2,Log drug reports,1
+2021-09-30,M2,M2,Log recent reports,0
+2021-09-30,M2,M2,Log recent reports,1
+2021-09-30,M2,M2,Reporting trend,0
+2021-09-30,M2,M2,Reporting trend,1
+2021-09-30,M2,M2,Log count of drug class neighbours,0
+2021-09-30,M2,M2,Log count of drug class neighbours,1
+2021-09-30,M2,M2,Log reports for drug class neighbours,0
+2021-09-30,M2,M2,Log reports for drug class neighbours,1
+2021-09-30,M2,M2,Highest chemical similarity,0
+2021-09-30,M2,M2,Highest chemical similarity,1
+2021-09-30,M2,M2,Log reports for chemical neighbours,0
+2021-09-30,M2,M2,Log reports for chemical neighbours,1
+2021-09-30,M3,M3,Days since first public record,0
+2021-09-30,M3,M3,Explicit request,0
+2021-09-30,M3,M3,Number of public reports,0
+2021-09-30,M3,M3,Other regulatory action,0
+2021-09-30,M3,M3,Periodic safety referral,0
+2021-09-30,M3,M3,Lower bound on years since US approval,0
+2021-09-30,M3,M3,Lower bound on years since US approval,1
+2021-09-30,M3,M3,Years since approval,0
+2021-09-30,M3,M3,Years since approval,1
+2021-09-30,M3,M3,Log drug reports,0
+2021-09-30,M3,M3,Log drug reports,1
+2021-09-30,M3,M3,Log recent reports,0
+2021-09-30,M3,M3,Log recent reports,1
+2021-09-30,M3,M3,Reporting trend,0
+2021-09-30,M3,M3,Reporting trend,1
+2021-09-30,M3,M3,Log count of drug class neighbours,0
+2021-09-30,M3,M3,Log count of drug class neighbours,1
+2021-09-30,M3,M3,Log reports for drug class neighbours,0
+2021-09-30,M3,M3,Log reports for drug class neighbours,1
+2021-09-30,M3,M3,Highest chemical similarity,0
+2021-09-30,M3,M3,Highest chemical similarity,1
+2021-09-30,M3,M3,Log reports for chemical neighbours,0
+2021-09-30,M3,M3,Log reports for chemical neighbours,1
+2021-09-30,M3,M3,Log number of human targets,0
+2021-09-30,M3,M3,Log number of human targets,1
+2021-09-30,M3,M3,Log reports for target neighbours,0
+2021-09-30,M3,M3,Log reports for target neighbours,1
+2021-12-31,M2,M2,Days since first public record,0
+2021-12-31,M2,M2,Explicit request,0
+2021-12-31,M2,M2,Number of public reports,0
+2021-12-31,M2,M2,Other regulatory action,0
+2021-12-31,M2,M2,Periodic safety referral,0
+2021-12-31,M2,M2,Lower bound on years since US approval,0
+2021-12-31,M2,M2,Lower bound on years since US approval,1
+2021-12-31,M2,M2,Years since approval,0
+2021-12-31,M2,M2,Years since approval,1
+2021-12-31,M2,M2,Log drug reports,0
+2021-12-31,M2,M2,Log drug reports,1
+2021-12-31,M2,M2,Log recent reports,0
+2021-12-31,M2,M2,Log recent reports,1
+2021-12-31,M2,M2,Reporting trend,0
+2021-12-31,M2,M2,Reporting trend,1
+2021-12-31,M2,M2,Log count of drug class neighbours,0
+2021-12-31,M2,M2,Log count of drug class neighbours,1
+2021-12-31,M2,M2,Log reports for drug class neighbours,0
+2021-12-31,M2,M2,Log reports for drug class neighbours,1
+2021-12-31,M2,M2,Highest chemical similarity,0
+2021-12-31,M2,M2,Highest chemical similarity,1
+2021-12-31,M2,M2,Log reports for chemical neighbours,0
+2021-12-31,M2,M2,Log reports for chemical neighbours,1
+2021-12-31,M3,M3,Days since first public record,0
+2021-12-31,M3,M3,Explicit request,0
+2021-12-31,M3,M3,Number of public reports,0
+2021-12-31,M3,M3,Other regulatory action,0
+2021-12-31,M3,M3,Periodic safety referral,0
+2021-12-31,M3,M3,Lower bound on years since US approval,0
+2021-12-31,M3,M3,Lower bound on years since US approval,1
+2021-12-31,M3,M3,Years since approval,0
+2021-12-31,M3,M3,Years since approval,1
+2021-12-31,M3,M3,Log drug reports,0
+2021-12-31,M3,M3,Log drug reports,1
+2021-12-31,M3,M3,Log recent reports,0
+2021-12-31,M3,M3,Log recent reports,1
+2021-12-31,M3,M3,Reporting trend,0
+2021-12-31,M3,M3,Reporting trend,1
+2021-12-31,M3,M3,Log count of drug class neighbours,0
+2021-12-31,M3,M3,Log count of drug class neighbours,1
+2021-12-31,M3,M3,Log reports for drug class neighbours,0
+2021-12-31,M3,M3,Log reports for drug class neighbours,1
+2021-12-31,M3,M3,Highest chemical similarity,0
+2021-12-31,M3,M3,Highest chemical similarity,1
+2021-12-31,M3,M3,Log reports for chemical neighbours,0
+2021-12-31,M3,M3,Log reports for chemical neighbours,1
+2021-12-31,M3,M3,Log number of human targets,0
+2021-12-31,M3,M3,Log number of human targets,1
+2021-12-31,M3,M3,Log reports for target neighbours,0
+2021-12-31,M3,M3,Log reports for target neighbours,1
+2022-03-31,M2,M2,Days since first public record,0
+2022-03-31,M2,M2,Explicit request,0
+2022-03-31,M2,M2,Number of public reports,0
+2022-03-31,M2,M2,Other regulatory action,0
+2022-03-31,M2,M2,Periodic safety referral,0
+2022-03-31,M2,M2,Lower bound on years since US approval,0
+2022-03-31,M2,M2,Lower bound on years since US approval,1
+2022-03-31,M2,M2,Years since approval,0
+2022-03-31,M2,M2,Years since approval,1
+2022-03-31,M2,M2,Log drug reports,0
+2022-03-31,M2,M2,Log drug reports,1
+2022-03-31,M2,M2,Log recent reports,0
+2022-03-31,M2,M2,Log recent reports,1
+2022-03-31,M2,M2,Reporting trend,0
+2022-03-31,M2,M2,Reporting trend,1
+2022-03-31,M2,M2,Log count of drug class neighbours,0
+2022-03-31,M2,M2,Log count of drug class neighbours,1
+2022-03-31,M2,M2,Log reports for drug class neighbours,0
+2022-03-31,M2,M2,Log reports for drug class neighbours,1
+2022-03-31,M2,M2,Highest chemical similarity,0
+2022-03-31,M2,M2,Highest chemical similarity,1
+2022-03-31,M2,M2,Log reports for chemical neighbours,0
+2022-03-31,M2,M2,Log reports for chemical neighbours,1
+2022-03-31,M3,M3,Days since first public record,0
+2022-03-31,M3,M3,Explicit request,0
+2022-03-31,M3,M3,Number of public reports,0
+2022-03-31,M3,M3,Other regulatory action,0
+2022-03-31,M3,M3,Periodic safety referral,0
+2022-03-31,M3,M3,Lower bound on years since US approval,0
+2022-03-31,M3,M3,Lower bound on years since US approval,1
+2022-03-31,M3,M3,Years since approval,0
+2022-03-31,M3,M3,Years since approval,1
+2022-03-31,M3,M3,Log drug reports,0
+2022-03-31,M3,M3,Log drug reports,1
+2022-03-31,M3,M3,Log recent reports,0
+2022-03-31,M3,M3,Log recent reports,1
+2022-03-31,M3,M3,Reporting trend,0
+2022-03-31,M3,M3,Reporting trend,1
+2022-03-31,M3,M3,Log count of drug class neighbours,0
+2022-03-31,M3,M3,Log count of drug class neighbours,1
+2022-03-31,M3,M3,Log reports for drug class neighbours,0
+2022-03-31,M3,M3,Log reports for drug class neighbours,1
+2022-03-31,M3,M3,Highest chemical similarity,0
+2022-03-31,M3,M3,Highest chemical similarity,1
+2022-03-31,M3,M3,Log reports for chemical neighbours,0
+2022-03-31,M3,M3,Log reports for chemical neighbours,1
+2022-03-31,M3,M3,Log number of human targets,0
+2022-03-31,M3,M3,Log number of human targets,1
+2022-03-31,M3,M3,Log reports for target neighbours,0
+2022-03-31,M3,M3,Log reports for target neighbours,1
+2022-06-30,M2,M2,Days since first public record,0
+2022-06-30,M2,M2,Explicit request,0
+2022-06-30,M2,M2,Number of public reports,0
+2022-06-30,M2,M2,Other regulatory action,0
+2022-06-30,M2,M2,Periodic safety referral,0
+2022-06-30,M2,M2,Lower bound on years since US approval,0
+2022-06-30,M2,M2,Lower bound on years since US approval,1
+2022-06-30,M2,M2,Years since approval,0
+2022-06-30,M2,M2,Years since approval,1
+2022-06-30,M2,M2,Log drug reports,0
+2022-06-30,M2,M2,Log drug reports,1
+2022-06-30,M2,M2,Log recent reports,0
+2022-06-30,M2,M2,Log recent reports,1
+2022-06-30,M2,M2,Reporting trend,0
+2022-06-30,M2,M2,Reporting trend,1
+2022-06-30,M2,M2,Log count of drug class neighbours,0
+2022-06-30,M2,M2,Log count of drug class neighbours,1
+2022-06-30,M2,M2,Log reports for drug class neighbours,0
+2022-06-30,M2,M2,Log reports for drug class neighbours,1
+2022-06-30,M2,M2,Highest chemical similarity,0
+2022-06-30,M2,M2,Highest chemical similarity,1
+2022-06-30,M2,M2,Log reports for chemical neighbours,0
+2022-06-30,M2,M2,Log reports for chemical neighbours,1
+2022-06-30,M3,M3,Days since first public record,0
+2022-06-30,M3,M3,Explicit request,0
+2022-06-30,M3,M3,Number of public reports,0
+2022-06-30,M3,M3,Other regulatory action,0
+2022-06-30,M3,M3,Periodic safety referral,0
+2022-06-30,M3,M3,Lower bound on years since US approval,0
+2022-06-30,M3,M3,Lower bound on years since US approval,1
+2022-06-30,M3,M3,Years since approval,0
+2022-06-30,M3,M3,Years since approval,1
+2022-06-30,M3,M3,Log drug reports,0
+2022-06-30,M3,M3,Log drug reports,1
+2022-06-30,M3,M3,Log recent reports,0
+2022-06-30,M3,M3,Log recent reports,1
+2022-06-30,M3,M3,Reporting trend,0
+2022-06-30,M3,M3,Reporting trend,1
+2022-06-30,M3,M3,Log count of drug class neighbours,0
+2022-06-30,M3,M3,Log count of drug class neighbours,1
+2022-06-30,M3,M3,Log reports for drug class neighbours,0
+2022-06-30,M3,M3,Log reports for drug class neighbours,1
+2022-06-30,M3,M3,Highest chemical similarity,0
+2022-06-30,M3,M3,Highest chemical similarity,1
+2022-06-30,M3,M3,Log reports for chemical neighbours,0
+2022-06-30,M3,M3,Log reports for chemical neighbours,1
+2022-06-30,M3,M3,Log number of human targets,0
+2022-06-30,M3,M3,Log number of human targets,1
+2022-06-30,M3,M3,Log reports for target neighbours,0
+2022-06-30,M3,M3,Log reports for target neighbours,1
+2022-09-30,M2,M2,Days since first public record,0
+2022-09-30,M2,M2,Explicit request,0
+2022-09-30,M2,M2,Number of public reports,0
+2022-09-30,M2,M2,Other regulatory action,0
+2022-09-30,M2,M2,Periodic safety referral,0
+2022-09-30,M2,M2,Lower bound on years since US approval,0
+2022-09-30,M2,M2,Lower bound on years since US approval,1
+2022-09-30,M2,M2,Years since approval,0
+2022-09-30,M2,M2,Years since approval,1
+2022-09-30,M2,M2,Log drug reports,0
+2022-09-30,M2,M2,Log drug reports,1
+2022-09-30,M2,M2,Log recent reports,0
+2022-09-30,M2,M2,Log recent reports,1
+2022-09-30,M2,M2,Reporting trend,0
+2022-09-30,M2,M2,Reporting trend,1
+2022-09-30,M2,M2,Log count of drug class neighbours,0
+2022-09-30,M2,M2,Log count of drug class neighbours,1
+2022-09-30,M2,M2,Log reports for drug class neighbours,0
+2022-09-30,M2,M2,Log reports for drug class neighbours,1
+2022-09-30,M2,M2,Highest chemical similarity,0
+2022-09-30,M2,M2,Highest chemical similarity,1
+2022-09-30,M2,M2,Log reports for chemical neighbours,0
+2022-09-30,M2,M2,Log reports for chemical neighbours,1
+2022-09-30,M3,M3,Days since first public record,0
+2022-09-30,M3,M3,Explicit request,0
+2022-09-30,M3,M3,Number of public reports,0
+2022-09-30,M3,M3,Other regulatory action,0
+2022-09-30,M3,M3,Periodic safety referral,0
+2022-09-30,M3,M3,Lower bound on years since US approval,0
+2022-09-30,M3,M3,Lower bound on years since US approval,1
+2022-09-30,M3,M3,Years since approval,0
+2022-09-30,M3,M3,Years since approval,1
+2022-09-30,M3,M3,Log drug reports,0
+2022-09-30,M3,M3,Log drug reports,1
+2022-09-30,M3,M3,Log recent reports,0
+2022-09-30,M3,M3,Log recent reports,1
+2022-09-30,M3,M3,Reporting trend,0
+2022-09-30,M3,M3,Reporting trend,1
+2022-09-30,M3,M3,Log count of drug class neighbours,0
+2022-09-30,M3,M3,Log count of drug class neighbours,1
+2022-09-30,M3,M3,Log reports for drug class neighbours,0
+2022-09-30,M3,M3,Log reports for drug class neighbours,1
+2022-09-30,M3,M3,Highest chemical similarity,0
+2022-09-30,M3,M3,Highest chemical similarity,1
+2022-09-30,M3,M3,Log reports for chemical neighbours,0
+2022-09-30,M3,M3,Log reports for chemical neighbours,1
+2022-09-30,M3,M3,Log number of human targets,0
+2022-09-30,M3,M3,Log number of human targets,1
+2022-09-30,M3,M3,Log reports for target neighbours,0
+2022-09-30,M3,M3,Log reports for target neighbours,1
+2022-12-31,M2,M2,Days since first public record,0
+2022-12-31,M2,M2,Explicit request,0
+2022-12-31,M2,M2,Number of public reports,0
+2022-12-31,M2,M2,Other regulatory action,0
+2022-12-31,M2,M2,Periodic safety referral,0
+2022-12-31,M2,M2,Lower bound on years since US approval,0
+2022-12-31,M2,M2,Lower bound on years since US approval,1
+2022-12-31,M2,M2,Years since approval,0
+2022-12-31,M2,M2,Years since approval,1
+2022-12-31,M2,M2,Log drug reports,0
+2022-12-31,M2,M2,Log drug reports,1
+2022-12-31,M2,M2,Log recent reports,0
+2022-12-31,M2,M2,Log recent reports,1
+2022-12-31,M2,M2,Reporting trend,0
+2022-12-31,M2,M2,Reporting trend,1
+2022-12-31,M2,M2,Log count of drug class neighbours,0
+2022-12-31,M2,M2,Log count of drug class neighbours,1
+2022-12-31,M2,M2,Log reports for drug class neighbours,0
+2022-12-31,M2,M2,Log reports for drug class neighbours,1
+2022-12-31,M2,M2,Highest chemical similarity,0
+2022-12-31,M2,M2,Highest chemical similarity,1
+2022-12-31,M2,M2,Log reports for chemical neighbours,0
+2022-12-31,M2,M2,Log reports for chemical neighbours,1
+2022-12-31,M3,M3,Days since first public record,0
+2022-12-31,M3,M3,Explicit request,0
+2022-12-31,M3,M3,Number of public reports,0
+2022-12-31,M3,M3,Other regulatory action,0
+2022-12-31,M3,M3,Periodic safety referral,0
+2022-12-31,M3,M3,Lower bound on years since US approval,0
+2022-12-31,M3,M3,Lower bound on years since US approval,1
+2022-12-31,M3,M3,Years since approval,0
+2022-12-31,M3,M3,Years since approval,1
+2022-12-31,M3,M3,Log drug reports,0
+2022-12-31,M3,M3,Log drug reports,1
+2022-12-31,M3,M3,Log recent reports,0
+2022-12-31,M3,M3,Log recent reports,1
+2022-12-31,M3,M3,Reporting trend,0
+2022-12-31,M3,M3,Reporting trend,1
+2022-12-31,M3,M3,Log count of drug class neighbours,0
+2022-12-31,M3,M3,Log count of drug class neighbours,1
+2022-12-31,M3,M3,Log reports for drug class neighbours,0
+2022-12-31,M3,M3,Log reports for drug class neighbours,1
+2022-12-31,M3,M3,Highest chemical similarity,0
+2022-12-31,M3,M3,Highest chemical similarity,1
+2022-12-31,M3,M3,Log reports for chemical neighbours,0
+2022-12-31,M3,M3,Log reports for chemical neighbours,1
+2022-12-31,M3,M3,Log number of human targets,0
+2022-12-31,M3,M3,Log number of human targets,1
+2022-12-31,M3,M3,Log reports for target neighbours,0
+2022-12-31,M3,M3,Log reports for target neighbours,1
+2023-03-31,M2,M2,Days since first public record,0
+2023-03-31,M2,M2,Explicit request,0
+2023-03-31,M2,M2,Number of public reports,0
+2023-03-31,M2,M2,Other regulatory action,0
+2023-03-31,M2,M2,Periodic safety referral,0
+2023-03-31,M2,M2,Lower bound on years since US approval,0
+2023-03-31,M2,M2,Lower bound on years since US approval,1
+2023-03-31,M2,M2,Years since approval,0
+2023-03-31,M2,M2,Years since approval,1
+2023-03-31,M2,M2,Log drug reports,0
+2023-03-31,M2,M2,Log drug reports,1
+2023-03-31,M2,M2,Log recent reports,0
+2023-03-31,M2,M2,Log recent reports,1
+2023-03-31,M2,M2,Reporting trend,0
+2023-03-31,M2,M2,Reporting trend,1
+2023-03-31,M2,M2,Log count of drug class neighbours,0
+2023-03-31,M2,M2,Log count of drug class neighbours,1
+2023-03-31,M2,M2,Log reports for drug class neighbours,0
+2023-03-31,M2,M2,Log reports for drug class neighbours,1
+2023-03-31,M2,M2,Highest chemical similarity,0
+2023-03-31,M2,M2,Highest chemical similarity,1
+2023-03-31,M2,M2,Log reports for chemical neighbours,0
+2023-03-31,M2,M2,Log reports for chemical neighbours,1
+2023-03-31,M3,M3,Days since first public record,0
+2023-03-31,M3,M3,Explicit request,0
+2023-03-31,M3,M3,Number of public reports,0
+2023-03-31,M3,M3,Other regulatory action,0
+2023-03-31,M3,M3,Periodic safety referral,0
+2023-03-31,M3,M3,Lower bound on years since US approval,0
+2023-03-31,M3,M3,Lower bound on years since US approval,1
+2023-03-31,M3,M3,Years since approval,0
+2023-03-31,M3,M3,Years since approval,1
+2023-03-31,M3,M3,Log drug reports,0
+2023-03-31,M3,M3,Log drug reports,1
+2023-03-31,M3,M3,Log recent reports,0
+2023-03-31,M3,M3,Log recent reports,1
+2023-03-31,M3,M3,Reporting trend,0
+2023-03-31,M3,M3,Reporting trend,1
+2023-03-31,M3,M3,Log count of drug class neighbours,0
+2023-03-31,M3,M3,Log count of drug class neighbours,1
+2023-03-31,M3,M3,Log reports for drug class neighbours,0
+2023-03-31,M3,M3,Log reports for drug class neighbours,1
+2023-03-31,M3,M3,Highest chemical similarity,0
+2023-03-31,M3,M3,Highest chemical similarity,1
+2023-03-31,M3,M3,Log reports for chemical neighbours,0
+2023-03-31,M3,M3,Log reports for chemical neighbours,1
+2023-03-31,M3,M3,Log number of human targets,0
+2023-03-31,M3,M3,Log number of human targets,1
+2023-03-31,M3,M3,Log reports for target neighbours,0
+2023-03-31,M3,M3,Log reports for target neighbours,1
+2023-06-30,M2,M2,Days since first public record,0
+2023-06-30,M2,M2,Explicit request,0
+2023-06-30,M2,M2,Number of public reports,0
+2023-06-30,M2,M2,Other regulatory action,0
+2023-06-30,M2,M2,Periodic safety referral,0
+2023-06-30,M2,M2,Lower bound on years since US approval,0
+2023-06-30,M2,M2,Lower bound on years since US approval,1
+2023-06-30,M2,M2,Years since approval,0
+2023-06-30,M2,M2,Years since approval,1
+2023-06-30,M2,M2,Log drug reports,0
+2023-06-30,M2,M2,Log drug reports,1
+2023-06-30,M2,M2,Log recent reports,0
+2023-06-30,M2,M2,Log recent reports,1
+2023-06-30,M2,M2,Reporting trend,0
+2023-06-30,M2,M2,Reporting trend,1
+2023-06-30,M2,M2,Log count of drug class neighbours,0
+2023-06-30,M2,M2,Log count of drug class neighbours,1
+2023-06-30,M2,M2,Log reports for drug class neighbours,0
+2023-06-30,M2,M2,Log reports for drug class neighbours,1
+2023-06-30,M2,M2,Highest chemical similarity,0
+2023-06-30,M2,M2,Highest chemical similarity,1
+2023-06-30,M2,M2,Log reports for chemical neighbours,0
+2023-06-30,M2,M2,Log reports for chemical neighbours,1
+2023-06-30,M3,M3,Days since first public record,0
+2023-06-30,M3,M3,Explicit request,0
+2023-06-30,M3,M3,Number of public reports,0
+2023-06-30,M3,M3,Other regulatory action,0
+2023-06-30,M3,M3,Periodic safety referral,0
+2023-06-30,M3,M3,Lower bound on years since US approval,0
+2023-06-30,M3,M3,Lower bound on years since US approval,1
+2023-06-30,M3,M3,Years since approval,0
+2023-06-30,M3,M3,Years since approval,1
+2023-06-30,M3,M3,Log drug reports,0
+2023-06-30,M3,M3,Log drug reports,1
+2023-06-30,M3,M3,Log recent reports,0
+2023-06-30,M3,M3,Log recent reports,1
+2023-06-30,M3,M3,Reporting trend,0
+2023-06-30,M3,M3,Reporting trend,1
+2023-06-30,M3,M3,Log count of drug class neighbours,0
+2023-06-30,M3,M3,Log count of drug class neighbours,1
+2023-06-30,M3,M3,Log reports for drug class neighbours,0
+2023-06-30,M3,M3,Log reports for drug class neighbours,1
+2023-06-30,M3,M3,Highest chemical similarity,0
+2023-06-30,M3,M3,Highest chemical similarity,1
+2023-06-30,M3,M3,Log reports for chemical neighbours,0
+2023-06-30,M3,M3,Log reports for chemical neighbours,1
+2023-06-30,M3,M3,Log number of human targets,0
+2023-06-30,M3,M3,Log number of human targets,1
+2023-06-30,M3,M3,Log reports for target neighbours,0
+2023-06-30,M3,M3,Log reports for target neighbours,1
+2023-09-30,M2,M2,Days since first public record,0
+2023-09-30,M2,M2,Explicit request,0
+2023-09-30,M2,M2,Number of public reports,0
+2023-09-30,M2,M2,Other regulatory action,0
+2023-09-30,M2,M2,Periodic safety referral,0
+2023-09-30,M2,M2,Lower bound on years since US approval,0
+2023-09-30,M2,M2,Lower bound on years since US approval,1
+2023-09-30,M2,M2,Years since approval,0
+2023-09-30,M2,M2,Years since approval,1
+2023-09-30,M2,M2,Log drug reports,0
+2023-09-30,M2,M2,Log drug reports,1
+2023-09-30,M2,M2,Log recent reports,0
+2023-09-30,M2,M2,Log recent reports,1
+2023-09-30,M2,M2,Reporting trend,0
+2023-09-30,M2,M2,Reporting trend,1
+2023-09-30,M2,M2,Log count of drug class neighbours,0
+2023-09-30,M2,M2,Log count of drug class neighbours,1
+2023-09-30,M2,M2,Log reports for drug class neighbours,0
+2023-09-30,M2,M2,Log reports for drug class neighbours,1
+2023-09-30,M2,M2,Highest chemical similarity,0
+2023-09-30,M2,M2,Highest chemical similarity,1
+2023-09-30,M2,M2,Log reports for chemical neighbours,0
+2023-09-30,M2,M2,Log reports for chemical neighbours,1
+2023-09-30,M3,M3,Days since first public record,0
+2023-09-30,M3,M3,Explicit request,0
+2023-09-30,M3,M3,Number of public reports,0
+2023-09-30,M3,M3,Other regulatory action,0
+2023-09-30,M3,M3,Periodic safety referral,0
+2023-09-30,M3,M3,Lower bound on years since US approval,0
+2023-09-30,M3,M3,Lower bound on years since US approval,1
+2023-09-30,M3,M3,Years since approval,0
+2023-09-30,M3,M3,Years since approval,1
+2023-09-30,M3,M3,Log drug reports,0
+2023-09-30,M3,M3,Log drug reports,1
+2023-09-30,M3,M3,Log recent reports,0
+2023-09-30,M3,M3,Log recent reports,1
+2023-09-30,M3,M3,Reporting trend,0
+2023-09-30,M3,M3,Reporting trend,1
+2023-09-30,M3,M3,Log count of drug class neighbours,0
+2023-09-30,M3,M3,Log count of drug class neighbours,1
+2023-09-30,M3,M3,Log reports for drug class neighbours,0
+2023-09-30,M3,M3,Log reports for drug class neighbours,1
+2023-09-30,M3,M3,Highest chemical similarity,0
+2023-09-30,M3,M3,Highest chemical similarity,1
+2023-09-30,M3,M3,Log reports for chemical neighbours,0
+2023-09-30,M3,M3,Log reports for chemical neighbours,1
+2023-09-30,M3,M3,Log number of human targets,0
+2023-09-30,M3,M3,Log number of human targets,1
+2023-09-30,M3,M3,Log reports for target neighbours,0
+2023-09-30,M3,M3,Log reports for target neighbours,1
+2023-12-31,M2,M2,Days since first public record,0
+2023-12-31,M2,M2,Explicit request,0
+2023-12-31,M2,M2,Number of public reports,0
+2023-12-31,M2,M2,Other regulatory action,0
+2023-12-31,M2,M2,Periodic safety referral,0
+2023-12-31,M2,M2,Lower bound on years since US approval,0
+2023-12-31,M2,M2,Lower bound on years since US approval,1
+2023-12-31,M2,M2,Years since approval,0
+2023-12-31,M2,M2,Years since approval,1
+2023-12-31,M2,M2,Log drug reports,0
+2023-12-31,M2,M2,Log drug reports,1
+2023-12-31,M2,M2,Log recent reports,0
+2023-12-31,M2,M2,Log recent reports,1
+2023-12-31,M2,M2,Reporting trend,0
+2023-12-31,M2,M2,Reporting trend,1
+2023-12-31,M2,M2,Log count of drug class neighbours,0
+2023-12-31,M2,M2,Log count of drug class neighbours,1
+2023-12-31,M2,M2,Log reports for drug class neighbours,0
+2023-12-31,M2,M2,Log reports for drug class neighbours,1
+2023-12-31,M2,M2,Highest chemical similarity,0
+2023-12-31,M2,M2,Highest chemical similarity,1
+2023-12-31,M2,M2,Log reports for chemical neighbours,0
+2023-12-31,M2,M2,Log reports for chemical neighbours,1
+2023-12-31,M3,M2,Days since first public record,0
+2023-12-31,M3,M2,Explicit request,0
+2023-12-31,M3,M2,Number of public reports,0
+2023-12-31,M3,M2,Other regulatory action,0
+2023-12-31,M3,M2,Periodic safety referral,0
+2023-12-31,M3,M2,Lower bound on years since US approval,0
+2023-12-31,M3,M2,Lower bound on years since US approval,1
+2023-12-31,M3,M2,Years since approval,0
+2023-12-31,M3,M2,Years since approval,1
+2023-12-31,M3,M2,Log drug reports,0
+2023-12-31,M3,M2,Log drug reports,1
+2023-12-31,M3,M2,Log recent reports,0
+2023-12-31,M3,M2,Log recent reports,1
+2023-12-31,M3,M2,Reporting trend,0
+2023-12-31,M3,M2,Reporting trend,1
+2023-12-31,M3,M2,Log count of drug class neighbours,0
+2023-12-31,M3,M2,Log count of drug class neighbours,1
+2023-12-31,M3,M2,Log reports for drug class neighbours,0
+2023-12-31,M3,M2,Log reports for drug class neighbours,1
+2023-12-31,M3,M2,Highest chemical similarity,0
+2023-12-31,M3,M2,Highest chemical similarity,1
+2023-12-31,M3,M2,Log reports for chemical neighbours,0
+2023-12-31,M3,M2,Log reports for chemical neighbours,1

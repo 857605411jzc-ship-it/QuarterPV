@@ -1,0 +1,17 @@
+Source,Predictor,Definition
+Regulatory history,Days since first public report,Days between the first dated public record and the review date.
+Regulatory history,Further information requested,"One if the entry wording explicitly requested further information, otherwise zero."
+Regulatory history,Number of public reports,Distinct monthly reports available at the review date.
+Regulatory history,Other signal recorded,"One if an entry appeared in the other signals section, otherwise zero."
+Regulatory history,Periodic safety review,"One if the entry referred to a periodic safety update report under the primary wording definition, otherwise zero."
+Drug age,US age lower bound in years,US approval age lower bound based on the dated 2015 Orange Book.
+Drug age,Years since earliest approval,"Years since the earliest recorded FDA, EMA or PMDA approval in the eligible catalogue. For a fully dated group the youngest constituent is used."
+FAERS,Log suspect drug cases,Natural logarithm of one plus the corrected suspect-drug case count across the two eligible recent source quarters.
+FAERS,Log recent event cases,Natural logarithm of one plus the corrected drug and event case count across the two eligible recent source quarters.
+FAERS,Change in log event cases,"Recent log case count minus the preceding log case count, each calculated over two eligible source quarters."
+ATC,Log ATC classmates,Natural logarithm of one plus the number of distinct catalogue substances sharing at least one fourth-level ATC class.
+ATC,ATC peer log cases,Mean log count of recent same-event FAERS cases among observable ATC peers. Each peer receives equal weight. Each count uses the natural logarithm of one plus the case count.
+Chemical similarity,Closest chemical similarity,"Highest Tanimoto coefficient strictly below one among catalogue peers, using a 2,048-bit chiral Morgan fingerprint of radius two."
+Chemical similarity,Chemical peer log cases,"Mean log count of recent same-event FAERS cases among observable chemical peers, weighted by the Tanimoto coefficient. Each count uses the natural logarithm of one plus the case count."
+Human targets,Log direct human targets,Natural logarithm of one plus the count of curated direct human single-protein targets. For a fully mapped group the maximum count per constituent is used.
+Human targets,Target peer log cases,"Mean log count of recent same-event FAERS cases among observable target-sharing peers, weighted by Jaccard similarity between curated UniProt sets. Each count uses the natural logarithm of one plus the case count."

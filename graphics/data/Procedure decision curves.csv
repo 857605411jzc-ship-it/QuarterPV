@@ -1,0 +1,26 @@
+Frame,Model,Threshold,Metric,Estimate
+All initial procedures,ROUTE,0.1,net benefit,0.3250188964474679
+All initial procedures,ROUTE,0.2,net benefit,0.272108843537415
+All initial procedures,ROUTE,0.3,net benefit,0.2040816326530612
+All initial procedures,ROUTE,0.4,net benefit,0.11337868480725621
+All initial procedures,ROUTE,0.5,net benefit,-0.013605442176870748
+All initial procedures,M2,0.1,net benefit,0.32123960695389264
+All initial procedures,M2,0.2,net benefit,0.26360544217687076
+All initial procedures,M2,0.3,net benefit,0.17201166180758018
+All initial procedures,M2,0.4,net benefit,0.061224489795918366
+All initial procedures,M2,0.5,net benefit,-0.06802721088435375
+All initial procedures,M3,0.1,net benefit,0.3204837490551776
+All initial procedures,M3,0.2,net benefit,0.26360544217687076
+All initial procedures,M3,0.3,net benefit,0.184645286686103
+All initial procedures,M3,0.4,net benefit,0.06349206349206346
+All initial procedures,M3,0.5,net benefit,-0.07482993197278912
+All initial procedures,Follow all,0.1,net benefit,0.2970521541950113
+All initial procedures,Follow none,0.1,net benefit,0.0
+All initial procedures,Follow all,0.2,net benefit,0.20918367346938777
+All initial procedures,Follow none,0.2,net benefit,0.0
+All initial procedures,Follow all,0.3,net benefit,0.09620991253644318
+All initial procedures,Follow none,0.3,net benefit,0.0
+All initial procedures,Follow all,0.4,net benefit,-0.05442176870748304
+All initial procedures,Follow none,0.4,net benefit,0.0
+All initial procedures,Follow all,0.5,net benefit,-0.2653061224489796
+All initial procedures,Follow none,0.5,net benefit,0.0

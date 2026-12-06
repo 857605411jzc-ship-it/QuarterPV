@@ -1,0 +1,5 @@
+Review quarter,Source quarter,Public date,SHA256,Source
+2022Q1,2021Q4,2022-03-09,8d41ec8d36aad4de3450840517bd52b8b21271ac936b52cb851f0654ea13a15b,https://fis.fda.gov/content/Exports/faers_ascii_2021Q4.zip
+2022Q2,2022Q1,2022-05-02,76cb17f81e49b145aefb108c7d6d486a8d39a86159e91de2e09f9ad9954c7291,https://fis.fda.gov/content/Exports/faers_ascii_2022q1.zip
+2022Q3,2022Q2,2022-08-02,3cc5a4fa96ff1ec58da4669e1e415cbf50812beef582244720cfa87a8df70d4f,https://fis.fda.gov/content/Exports/faers_ascii_2022q2.zip
+2022Q4,2022Q3,2022-11-04,810689d34c0f1a81599996f8d59619a2efa887ffda68850f9c2ab941c075986c,https://fis.fda.gov/content/Exports/faers_ascii_2022Q3.zip

@@ -1,0 +1,11 @@
+Model,Review capacity,Expected
+M0,3,13.621
+M0,5,22.701
+Route-only,3,17.264
+Route-only,5,28.774
+M1,3,19.5
+M1,5,27.5
+M2,3,17.5
+M2,5,26.5
+M3,3,16.5
+M3,5,28.0

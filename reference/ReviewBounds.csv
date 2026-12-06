@@ -1,0 +1,73 @@
+Scenario,Review capacity,Comparison,Scope,Documented revisions,Additional confirmed revisions,Uncertain outcomes,Different selection probability among uncertain outcomes,Observed difference,Lower bound,Upper bound
+Earlier review of 35 referrals,3,M3-M2,narrow,60,6,29,1,-1.0,-1.0,0.0
+Earlier review of 35 referrals,3,M3-M2,wide,60,6,87,12,-1.0,-5.0,4.0
+Earlier review of 35 referrals,3,M2-M1,narrow,60,6,29,0,-2.0,-2.0,-2.0
+Earlier review of 35 referrals,3,M2-M1,wide,60,6,87,8,-2.0,-5.0,3.0
+Earlier review of 35 referrals,3,M1-M0,narrow,60,6,29,29,4.85482456,-1.22324561,4.85482456
+Earlier review of 35 referrals,3,M1-M0,wide,60,6,87,87,4.85482456,-11.26008772,16.11491228
+Earlier review of 35 referrals,5,M3-M2,narrow,60,6,29,1,1.5,1.5,2.5
+Earlier review of 35 referrals,5,M3-M2,wide,60,6,87,8,1.5,-2.0,3.5
+Earlier review of 35 referrals,5,M2-M1,narrow,60,6,29,0,-1.0,-1.0,-1.0
+Earlier review of 35 referrals,5,M2-M1,wide,60,6,87,11,-1.0,-5.0,4.0
+Earlier review of 35 referrals,5,M1-M0,narrow,60,6,29,29,3.09137427,-7.03874269,3.09137427
+Earlier review of 35 referrals,5,M1-M0,wide,60,6,87,83,3.09137427,-14.99049708,18.08187135
+Review of 35 referrals,3,M3-M2,narrow,70,16,19,1,-1.0,-1.0,0.0
+Review of 35 referrals,3,M3-M2,wide,70,16,77,12,-1.0,-5.0,4.0
+Review of 35 referrals,3,M2-M1,narrow,70,16,19,0,-2.0,-2.0,-2.0
+Review of 35 referrals,3,M2-M1,wide,70,16,77,8,-2.0,-5.0,3.0
+Review of 35 referrals,3,M1-M0,narrow,70,16,19,19,2.77324561,-1.22324561,2.77324561
+Review of 35 referrals,3,M1-M0,wide,70,16,77,77,2.77324561,-11.26008772,14.03333333
+Review of 35 referrals,5,M3-M2,narrow,70,16,19,1,1.5,1.5,2.5
+Review of 35 referrals,5,M3-M2,wide,70,16,77,8,1.5,-2.0,3.5
+Review of 35 referrals,5,M2-M1,narrow,70,16,19,0,-1.0,-1.0,-1.0
+Review of 35 referrals,5,M2-M1,wide,70,16,77,11,-1.0,-5.0,4.0
+Review of 35 referrals,5,M1-M0,narrow,70,16,19,19,-0.37792398,-7.03874269,-0.37792398
+Review of 35 referrals,5,M1-M0,wide,70,16,77,73,-0.37792398,-14.99049708,14.6125731
+Review of 37 referrals,3,M3-M2,narrow,70,16,21,1,-1.0,-1.0,0.0
+Review of 37 referrals,3,M3-M2,wide,70,16,77,12,-1.0,-5.0,4.0
+Review of 37 referrals,3,M2-M1,narrow,70,16,21,0,-2.0,-2.0,-2.0
+Review of 37 referrals,3,M2-M1,wide,70,16,77,8,-2.0,-5.0,3.0
+Review of 37 referrals,3,M1-M0,narrow,70,16,21,21,2.77324561,-1.72324561,2.77324561
+Review of 37 referrals,3,M1-M0,wide,70,16,77,77,2.77324561,-11.26008772,14.03333333
+Review of 37 referrals,5,M3-M2,narrow,70,16,21,1,1.5,1.5,2.5
+Review of 37 referrals,5,M3-M2,wide,70,16,77,8,1.5,-2.0,3.5
+Review of 37 referrals,5,M2-M1,narrow,70,16,21,0,-1.0,-1.0,-1.0
+Review of 37 referrals,5,M2-M1,wide,70,16,77,11,-1.0,-5.0,4.0
+Review of 37 referrals,5,M1-M0,narrow,70,16,21,21,-0.37792398,-7.87207602,-0.37792398
+Review of 37 referrals,5,M1-M0,wide,70,16,77,73,-0.37792398,-14.99049708,14.6125731
+Direct PSUSA in 35 referrals,3,M3-M2,narrow,69,15,20,1,-1.0,-1.0,0.0
+Direct PSUSA in 35 referrals,3,M3-M2,wide,69,15,78,12,-1.0,-5.0,4.0
+Direct PSUSA in 35 referrals,3,M2-M1,narrow,69,15,20,0,-2.0,-2.0,-2.0
+Direct PSUSA in 35 referrals,3,M2-M1,wide,69,15,78,8,-2.0,-5.0,3.0
+Direct PSUSA in 35 referrals,3,M1-M0,narrow,69,15,20,20,3.10657895,-1.22324561,3.10657895
+Direct PSUSA in 35 referrals,3,M1-M0,wide,69,15,78,78,3.10657895,-11.26008772,14.36666667
+Direct PSUSA in 35 referrals,5,M3-M2,narrow,69,15,20,1,1.5,1.5,2.5
+Direct PSUSA in 35 referrals,5,M3-M2,wide,69,15,78,8,1.5,-2.0,3.5
+Direct PSUSA in 35 referrals,5,M2-M1,narrow,69,15,20,0,-1.0,-1.0,-1.0
+Direct PSUSA in 35 referrals,5,M2-M1,wide,69,15,78,11,-1.0,-5.0,4.0
+Direct PSUSA in 35 referrals,5,M1-M0,narrow,69,15,20,20,0.17763158,-7.03874269,0.17763158
+Direct PSUSA in 35 referrals,5,M1-M0,wide,69,15,78,74,0.17763158,-14.99049708,15.16812865
+Direct PSUSA with full event and product scope,3,M3-M2,narrow,66,12,23,1,-1.0,-1.0,0.0
+Direct PSUSA with full event and product scope,3,M3-M2,wide,66,12,81,12,-1.0,-5.0,4.0
+Direct PSUSA with full event and product scope,3,M2-M1,narrow,66,12,23,0,-2.0,-2.0,-2.0
+Direct PSUSA with full event and product scope,3,M2-M1,wide,66,12,81,8,-2.0,-5.0,3.0
+Direct PSUSA with full event and product scope,3,M1-M0,narrow,66,12,23,23,3.63114035,-1.22324561,3.63114035
+Direct PSUSA with full event and product scope,3,M1-M0,wide,66,12,81,81,3.63114035,-11.26008772,14.89122807
+Direct PSUSA with full event and product scope,5,M3-M2,narrow,66,12,23,1,1.5,1.5,2.5
+Direct PSUSA with full event and product scope,5,M3-M2,wide,66,12,81,8,1.5,-2.0,3.5
+Direct PSUSA with full event and product scope,5,M2-M1,narrow,66,12,23,0,-1.0,-1.0,-1.0
+Direct PSUSA with full event and product scope,5,M2-M1,wide,66,12,81,11,-1.0,-5.0,4.0
+Direct PSUSA with full event and product scope,5,M1-M0,narrow,66,12,23,23,1.05190058,-7.03874269,1.05190058
+Direct PSUSA with full event and product scope,5,M1-M0,wide,66,12,81,77,1.05190058,-14.99049708,16.04239766
+Review excluding formulation restrictions,3,M3-M2,narrow,69,15,20,1,-1.0,-1.0,0.0
+Review excluding formulation restrictions,3,M3-M2,wide,69,15,78,12,-1.0,-5.0,4.0
+Review excluding formulation restrictions,3,M2-M1,narrow,69,15,20,0,-2.0,-2.0,-2.0
+Review excluding formulation restrictions,3,M2-M1,wide,69,15,78,8,-2.0,-5.0,3.0
+Review excluding formulation restrictions,3,M1-M0,narrow,69,15,20,20,2.93991228,-1.22324561,2.93991228
+Review excluding formulation restrictions,3,M1-M0,wide,69,15,78,78,2.93991228,-11.26008772,14.2
+Review excluding formulation restrictions,5,M3-M2,narrow,69,15,20,1,1.5,1.5,2.5
+Review excluding formulation restrictions,5,M3-M2,wide,69,15,78,8,1.5,-2.0,3.5
+Review excluding formulation restrictions,5,M2-M1,narrow,69,15,20,0,-1.0,-1.0,-1.0
+Review excluding formulation restrictions,5,M2-M1,wide,69,15,78,11,-1.0,-5.0,4.0
+Review excluding formulation restrictions,5,M1-M0,narrow,69,15,20,20,-0.1001462,-7.03874269,-0.1001462
+Review excluding formulation restrictions,5,M1-M0,wide,69,15,78,74,-0.1001462,-14.99049708,14.89035088

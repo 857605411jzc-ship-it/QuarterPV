@@ -1,0 +1,82 @@
+Period,Review quarter,Follow up quarter,Population,Capacity,Previous quarters,Slots,Observed pairs,Same case and pair only,Previously known case with new pair only,Any newly seen case,Same case and pair at three quarters,Any first edition,Case and pair memberships
+Historical,2022Q2,2022Q3,All eligible pairs,,2,3416726,23812,931,715,22166,,14063,39807
+Historical,2022Q2,2022Q3,Previously observed,,2,25160,6318,931,135,5252,,3539,12567
+Historical,2022Q2,2022Q3,Previously unobserved,,2,3391566,17494,0,580,16914,,10524,27240
+Historical,2022Q3,2022Q4,All eligible pairs,,3,3338405,24057,1661,1058,21338,1661,13758,42646
+Historical,2022Q3,2022Q4,Previously observed,,3,43492,9220,1661,270,7289,1661,4990,18236
+Historical,2022Q3,2022Q4,Previously unobserved,,3,3294913,14837,0,788,14049,0,8768,24410
+Historical,2022Q4,2023Q1,All eligible pairs,,4,3470530,25292,2350,1348,21594,1941,14820,43363
+Historical,2022Q4,2023Q1,Previously observed,,4,58279,11836,2350,440,9046,1941,6418,22449
+Historical,2022Q4,2023Q1,Previously unobserved,,4,3412251,13456,0,908,12548,0,8402,20914
+Historical,2022Q2,2022Q3,Volume with ATC level 4,20,,20,7,0,0,7,,6,14
+Historical,2022Q2,2022Q3,Volume with ATC level 4,50,,50,21,0,0,21,,19,36
+Historical,2022Q2,2022Q3,Volume with ATC level 4,100,,100,34,1,1,32,,25,62
+Historical,2022Q2,2022Q3,Volume with combined network,20,,20,8,0,0,8,,7,16
+Historical,2022Q2,2022Q3,Volume with combined network,50,,50,22,0,0,22,,20,45
+Historical,2022Q2,2022Q3,Volume with combined network,100,,100,33,1,0,32,,26,69
+Historical,2022Q3,2022Q4,Volume with ATC level 4,20,,20,8,0,1,7,0,5,12
+Historical,2022Q3,2022Q4,Volume with ATC level 4,50,,50,15,0,1,14,0,9,22
+Historical,2022Q3,2022Q4,Volume with ATC level 4,100,,100,26,2,1,23,2,15,43
+Historical,2022Q3,2022Q4,Volume with combined network,20,,20,8,0,1,7,0,5,12
+Historical,2022Q3,2022Q4,Volume with combined network,50,,50,17,0,1,16,0,11,28
+Historical,2022Q3,2022Q4,Volume with combined network,100,,100,28,2,1,25,2,17,49
+Historical,2022Q4,2023Q1,Volume with ATC level 4,20,,20,8,2,0,6,1,4,15
+Historical,2022Q4,2023Q1,Volume with ATC level 4,50,,50,18,2,0,16,1,12,27
+Historical,2022Q4,2023Q1,Volume with ATC level 4,100,,100,32,3,1,28,1,22,70
+Historical,2022Q4,2023Q1,Volume with combined network,20,,20,8,3,0,5,2,3,15
+Historical,2022Q4,2023Q1,Volume with combined network,50,,50,16,3,0,13,2,10,24
+Historical,2022Q4,2023Q1,Volume with combined network,100,,100,32,4,1,27,2,21,59
+Development,2023Q2,2023Q3,All eligible pairs,,1,5232315,34880,0,1177,33703,,21064,59774
+Development,2023Q2,2023Q3,Previously observed,,1,0,0,0,0,0,,0,0
+Development,2023Q2,2023Q3,Previously unobserved,,1,5232315,34880,0,1177,33703,,21064,59774
+Development,2023Q3,2023Q4,All eligible pairs,,2,5334762,33997,1566,1207,31224,,19881,56411
+Development,2023Q3,2023Q4,Previously observed,,2,33381,8629,1566,213,6850,,4699,17005
+Development,2023Q3,2023Q4,Previously unobserved,,2,5301381,25368,0,994,24374,,15182,39406
+Development,2023Q4,2024Q1,All eligible pairs,,3,5261061,35616,2622,1663,31331,2622,20738,58579
+Development,2023Q4,2024Q1,Previously observed,,3,59913,13973,2622,527,10824,2622,7417,25602
+Development,2023Q4,2024Q1,Previously unobserved,,3,5201148,21643,0,1136,20507,0,13321,32977
+Development,2024Q1,2024Q2,All eligible pairs,,4,5198457,30941,2568,2023,26350,2107,19012,51371
+Development,2024Q1,2024Q2,Previously observed,,4,79700,14171,2568,621,10982,2107,8143,26087
+Development,2024Q1,2024Q2,Previously unobserved,,4,5118757,16770,0,1402,15368,0,10869,25284
+Development,2024Q2,2024Q3,All eligible pairs,,5,5130008,32036,2871,2022,27143,1992,19778,56424
+Development,2024Q2,2024Q3,Previously observed,,5,95956,16099,2871,731,12497,1992,9325,30075
+Development,2024Q2,2024Q3,Previously unobserved,,5,5034052,15937,0,1291,14646,0,10453,26349
+Development,2024Q3,2024Q4,All eligible pairs,,6,5193360,32814,3172,2464,27178,2122,19937,58536
+Development,2024Q3,2024Q4,Previously observed,,6,113201,17796,3172,1009,13615,2122,10320,35625
+Development,2024Q3,2024Q4,Previously unobserved,,6,5080159,15018,0,1455,13563,0,9617,22911
+Development,2023Q2,2023Q3,Volume with ATC level 4,20,,20,6,0,1,5,,4,12
+Development,2023Q2,2023Q3,Volume with ATC level 4,50,,50,16,0,2,14,,8,25
+Development,2023Q2,2023Q3,Volume with ATC level 4,100,,100,33,0,2,31,,21,79
+Development,2023Q2,2023Q3,Volume with combined network,20,,20,5,0,1,4,,3,11
+Development,2023Q2,2023Q3,Volume with combined network,50,,50,15,0,1,14,,8,25
+Development,2023Q2,2023Q3,Volume with combined network,100,,100,34,0,2,32,,21,76
+Development,2023Q3,2023Q4,Volume with ATC level 4,20,,20,6,0,1,5,,2,8
+Development,2023Q3,2023Q4,Volume with ATC level 4,50,,50,11,0,1,10,,7,18
+Development,2023Q3,2023Q4,Volume with ATC level 4,100,,100,26,1,2,23,,18,47
+Development,2023Q3,2023Q4,Volume with combined network,20,,20,6,0,1,5,,2,8
+Development,2023Q3,2023Q4,Volume with combined network,50,,50,11,0,1,10,,7,14
+Development,2023Q3,2023Q4,Volume with combined network,100,,100,27,1,2,24,,19,51
+Development,2023Q4,2024Q1,Volume with ATC level 4,20,,20,7,1,0,6,1,3,11
+Development,2023Q4,2024Q1,Volume with ATC level 4,50,,50,21,2,1,18,2,9,32
+Development,2023Q4,2024Q1,Volume with ATC level 4,100,,100,41,3,1,37,3,22,66
+Development,2023Q4,2024Q1,Volume with combined network,20,,20,8,1,0,7,1,4,13
+Development,2023Q4,2024Q1,Volume with combined network,50,,50,20,2,1,17,2,8,30
+Development,2023Q4,2024Q1,Volume with combined network,100,,100,41,3,1,37,3,22,66
+Development,2024Q1,2024Q2,Volume with ATC level 4,20,,20,6,0,0,6,0,3,9
+Development,2024Q1,2024Q2,Volume with ATC level 4,50,,50,15,1,0,14,0,9,25
+Development,2024Q1,2024Q2,Volume with ATC level 4,100,,100,30,2,0,28,0,19,68
+Development,2024Q1,2024Q2,Volume with combined network,20,,20,7,1,0,6,1,3,10
+Development,2024Q1,2024Q2,Volume with combined network,50,,50,13,2,0,11,1,7,21
+Development,2024Q1,2024Q2,Volume with combined network,100,,100,25,3,0,22,1,17,46
+Development,2024Q2,2024Q3,Volume with ATC level 4,20,,20,10,1,1,8,1,7,21
+Development,2024Q2,2024Q3,Volume with ATC level 4,50,,50,19,2,1,16,2,12,33
+Development,2024Q2,2024Q3,Volume with ATC level 4,100,,100,35,3,2,30,3,22,61
+Development,2024Q2,2024Q3,Volume with combined network,20,,20,10,1,1,8,1,7,21
+Development,2024Q2,2024Q3,Volume with combined network,50,,50,19,2,1,16,2,12,33
+Development,2024Q2,2024Q3,Volume with combined network,100,,100,34,3,2,29,3,20,61
+Development,2024Q3,2024Q4,Volume with ATC level 4,20,,20,3,0,1,2,0,2,6
+Development,2024Q3,2024Q4,Volume with ATC level 4,50,,50,7,0,1,6,0,6,12
+Development,2024Q3,2024Q4,Volume with ATC level 4,100,,100,21,0,2,19,0,14,35
+Development,2024Q3,2024Q4,Volume with combined network,20,,20,3,0,1,2,0,2,6
+Development,2024Q3,2024Q4,Volume with combined network,50,,50,7,0,1,6,0,6,12
+Development,2024Q3,2024Q4,Volume with combined network,100,,100,20,0,3,17,0,11,34

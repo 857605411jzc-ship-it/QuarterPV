@@ -1,0 +1,17 @@
+Source,Predictor,Public date column,Measurement column
+Regulatory history,Days since first public report,Regulatory history date,Regulatory history measured
+Regulatory history,Further information requested,Regulatory history date,Regulatory history measured
+Regulatory history,Number of public reports,Regulatory history date,Regulatory history measured
+Regulatory history,Other signal recorded,Regulatory history date,Regulatory history measured
+Regulatory history,Periodic safety review,Regulatory history date,Regulatory history measured
+Drug age,US age lower bound in years,Drug age date,Drug age measured
+Drug age,Years since earliest approval,Drug age date,Drug age measured
+FAERS,Log suspect drug cases,FAERS date,FAERS measured
+FAERS,Log recent event cases,FAERS date,FAERS measured
+FAERS,Change in log event cases,FAERS date,FAERS measured
+ATC,Log ATC classmates,ATC date,ATC measured
+ATC,ATC peer log cases,ATC date,ATC measured
+Chemical similarity,Closest chemical similarity,Chemical similarity date,Chemical similarity measured
+Chemical similarity,Chemical peer log cases,Chemical similarity date,Chemical similarity measured
+Human targets,Log direct human targets,Human targets date,Human targets measured
+Human targets,Target peer log cases,Human targets date,Human targets measured

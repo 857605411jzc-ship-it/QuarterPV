@@ -1,0 +1,7 @@
+Source,Public date,URL,SHA256
+DrugCentral 2018,2018-10-31,https://unmtid-dbs.net/download/DrugCentral/20180826/drugcentral.dump.08262018.sql.gz,73670de7bbe32afedb0a78d70d93f9c6c54f51f21c94b6a9bd9d6338c580e11a
+DrugCentral 2020,2020-09-30,https://unmtid-dbs.net/download/DrugCentral/20200918/drugcentral-pgdump_20200918.sql.gz,a4110965f1c8902ce12d5d9424e4db73592d13b24cf819df766fba013576b3e9
+DrugCentral 2022,2022-09-30,https://unmtid-dbs.net/download/DrugCentral/2022-08-22/drugcentral.dump.08222022.sql.gz,c2a1c958d521706ccb7256b03f3546c0b0680a653e276bc9dbcb95cc79f3f4c2
+Himmelstein DrugBank,2015-05-31,https://raw.githubusercontent.com/dhimmel/drugbank/3e87872db5fca5ac427ce27464ab945c0ceb4ec6/data/drugbank.tsv,ec040c30759847c601e6c5566d437fd5e25f5bdff198bd8f48f011a77f2da01e
+Himmelstein DrugBank,2015-05-31,https://raw.githubusercontent.com/dhimmel/drugbank/3e87872db5fca5ac427ce27464ab945c0ceb4ec6/data/pubchem-mapping.tsv,c842d787d39741bd8957b2224c4899d21afa5cb353b152fdef5658467d93c292
+Himmelstein DrugBank,2015-05-31,https://raw.githubusercontent.com/dhimmel/drugbank/3e87872db5fca5ac427ce27464ab945c0ceb4ec6/data/mapping.tsv.gz,e6988422ba6019ebbdcac778778512f6c0e54e754a2fe96296de07359dd66b69

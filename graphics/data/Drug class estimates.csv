@@ -1,0 +1,4 @@
+Scope,Group,Assessments,Direct M3 evidence,M3 minus M2 Brier score,Lower 95 percent limit,Upper 95 percent limit
+Deployed models,Small molecule,58,14,0.016874775128249652,-0.02138078134943615,0.07737629618759678
+Deployed models,biologic,34,32,0.006598234973109861,-0.058092751108900345,0.09424190801934393
+Deployed models,Small molecule minus biologic,92,46,0.01027654015513979,-0.0871335013644237,0.09947515943164215
